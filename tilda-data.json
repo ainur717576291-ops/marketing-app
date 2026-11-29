@@ -1,6 +1,6 @@
 {
   "source": "Tilda webhook (per-form registration events) + разовый бэкфилл из ручной таблицы (Вебинар, до 2026-08-17)",
-  "total_records": 20,
+  "total_records": 21,
   "raw": {
     "Вебинар": [
       {
@@ -82,6 +82,10 @@
       {
         "date": "2026-11-01",
         "organic": false
+      },
+      {
+        "date": "2026-11-29",
+        "organic": true
       },
       {
         "date": "2026-09-03",
