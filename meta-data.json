@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T19:33:53Z",
+  "generated_at": "2026-12-03T19:33:47Z",
   "source": "Meta Marketing API (campaign-level daily insights), 2 рекламных кабинета",
   "note": "spend в USD (валюта кабинетов); clicks = клики по ссылке; registrations = Вебинар: CompleteRegistration + лид-формы FB, Интенсив: lead; неподписанные кампании по умолчанию отнесены к Вебинар (подтверждено 2026-08-13)",
-  "total_rows_seen": 1265,
+  "total_rows_seen": 1272,
   "raw": {
     "Вебинар": [
       {
@@ -7420,14 +7420,14 @@
       },
       {
         "date": "2026-12-02",
-        "spend": 67.91,
-        "clicks": 240,
+        "spend": 68.04,
+        "clicks": 242,
         "registrations": 25,
         "landing": 204
       },
       {
         "date": "2026-12-02",
-        "spend": 59.42,
+        "spend": 59.48,
         "clicks": 39,
         "registrations": 0,
         "landing": 0
@@ -7441,7 +7441,7 @@
       },
       {
         "date": "2026-12-02",
-        "spend": 40.74,
+        "spend": 40.82,
         "clicks": 146,
         "registrations": 1,
         "landing": 8
@@ -7455,14 +7455,14 @@
       },
       {
         "date": "2026-12-02",
-        "spend": 36.49,
+        "spend": 36.9,
         "clicks": 24,
         "registrations": 4,
         "landing": 22
       },
       {
         "date": "2026-12-02",
-        "spend": 21.09,
+        "spend": 21.22,
         "clicks": 26,
         "registrations": 11,
         "landing": 22
@@ -7473,6 +7473,55 @@
         "clicks": 137,
         "registrations": 26,
         "landing": 123
+      },
+      {
+        "date": "2026-12-03",
+        "spend": 37.02,
+        "clicks": 83,
+        "registrations": 9,
+        "landing": 77
+      },
+      {
+        "date": "2026-12-03",
+        "spend": 24.44,
+        "clicks": 8,
+        "registrations": 0,
+        "landing": 0
+      },
+      {
+        "date": "2026-12-03",
+        "spend": 7.03,
+        "clicks": 61,
+        "registrations": 12,
+        "landing": 50
+      },
+      {
+        "date": "2026-12-03",
+        "spend": 22.86,
+        "clicks": 112,
+        "registrations": 0,
+        "landing": 2
+      },
+      {
+        "date": "2026-12-03",
+        "spend": 12.51,
+        "clicks": 14,
+        "registrations": 2,
+        "landing": 8
+      },
+      {
+        "date": "2026-12-03",
+        "spend": 16.84,
+        "clicks": 17,
+        "registrations": 5,
+        "landing": 14
+      },
+      {
+        "date": "2026-12-03",
+        "spend": 6.9,
+        "clicks": 81,
+        "registrations": 13,
+        "landing": 70
       },
       {
         "date": "2026-10-20",
