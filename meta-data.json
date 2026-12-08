@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T19:33:45Z",
+  "generated_at": "2026-12-08T19:33:43Z",
   "source": "Meta Marketing API (campaign-level daily insights), 2 рекламных кабинета",
   "note": "spend в USD (валюта кабинетов); clicks = клики по ссылке; registrations = Вебинар: CompleteRegistration + лид-формы FB, Интенсив: lead; неподписанные кампании по умолчанию отнесены к Вебинар (подтверждено 2026-08-13)",
-  "total_rows_seen": 1289,
+  "total_rows_seen": 1300,
   "raw": {
     "Вебинар": [
       {
@@ -7581,45 +7581,115 @@
       },
       {
         "date": "2026-12-07",
-        "spend": 20.38,
+        "spend": 20.48,
         "clicks": 97,
         "registrations": 7,
         "landing": 83
       },
       {
         "date": "2026-12-07",
-        "spend": 5.76,
+        "spend": 5.79,
         "clicks": 37,
         "registrations": 9,
         "landing": 30
       },
       {
         "date": "2026-12-07",
-        "spend": 24.62,
+        "spend": 24.63,
         "clicks": 82,
         "registrations": 0,
         "landing": 2
       },
       {
         "date": "2026-12-07",
-        "spend": 7.85,
+        "spend": 7.87,
         "clicks": 12,
         "registrations": 0,
         "landing": 0
       },
       {
         "date": "2026-12-07",
-        "spend": 12.33,
+        "spend": 12.74,
         "clicks": 17,
         "registrations": 2,
         "landing": 12
       },
       {
         "date": "2026-12-07",
-        "spend": 7.9,
+        "spend": 7.91,
         "clicks": 77,
         "registrations": 13,
-        "landing": 67
+        "landing": 68
+      },
+      {
+        "date": "2026-12-08",
+        "spend": 19.63,
+        "clicks": 70,
+        "registrations": 10,
+        "landing": 62
+      },
+      {
+        "date": "2026-12-08",
+        "spend": 13.85,
+        "clicks": 15,
+        "registrations": 2,
+        "landing": 0
+      },
+      {
+        "date": "2026-12-08",
+        "spend": 5.05,
+        "clicks": 45,
+        "registrations": 3,
+        "landing": 37
+      },
+      {
+        "date": "2026-12-08",
+        "spend": 29.24,
+        "clicks": 123,
+        "registrations": 0,
+        "landing": 0
+      },
+      {
+        "date": "2026-12-08",
+        "spend": 0.33,
+        "clicks": 0,
+        "registrations": 0,
+        "landing": 0
+      },
+      {
+        "date": "2026-12-08",
+        "spend": 40.21,
+        "clicks": 26,
+        "registrations": 6,
+        "landing": 25
+      },
+      {
+        "date": "2026-12-08",
+        "spend": 8.5,
+        "clicks": 9,
+        "registrations": 1,
+        "landing": 8
+      },
+      {
+        "date": "2026-12-08",
+        "spend": 5.42,
+        "clicks": 49,
+        "registrations": 13,
+        "landing": 46
+      },
+      {
+        "date": "2026-12-08",
+        "spend": 28.75,
+        "clicks": 21,
+        "registrations": 4,
+        "landing": 15
+      },
+      {
+        "date": "2026-12-08",
+        "spend": 19.35,
+        "clicks": 62,
+        "registrations": 3,
+        "landing": 48
       },
       {
         "date": "2026-10-20",
@@ -9025,8 +9095,15 @@
       },
       {
         "date": "2026-12-07",
-        "spend": 14.52,
+        "spend": 14.53,
         "clicks": 54,
+        "registrations": 0,
+        "landing": 0
+      },
+      {
+        "date": "2026-12-08",
+        "spend": 11.13,
+        "clicks": 64,
         "registrations": 0,
         "landing": 0
       }
