@@ -1,11 +1,21 @@
 {
-  "generated_at": "2026-12-07T19:27:06Z",
+  "generated_at": "2026-12-08T19:27:06Z",
   "source": "Bizon365 API (webinars/reports/getlist), по сессиям",
   "note": "attended = единовременный максимум зрителей сеанса; viewers = всего уникальных зрителей; stayed = были в комнате в последние 5 мин эфира (досидели до конца). Регистрации в Бизоне не ведутся (они на Тильде)",
-  "total_sessions_seen": 1365,
-  "unmapped_sessions": 95,
+  "total_sessions_seen": 1368,
+  "unmapped_sessions": 96,
   "raw": {
     "Интенсив": [
+      {
+        "date": "2026-12-08",
+        "attended": 0
+      },
+      {
+        "date": "2026-12-08",
+        "attended": 4,
+        "viewers": 5,
+        "stayed": 4
+      },
       {
         "date": "2026-12-07",
         "attended": 0
