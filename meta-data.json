@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T19:33:40Z",
+  "generated_at": "2026-12-22T19:33:42Z",
   "source": "Meta Marketing API (campaign-level daily insights), 2 рекламных кабинета",
   "note": "spend в USD (валюта кабинетов); clicks = клики по ссылке; registrations = Вебинар: CompleteRegistration + лид-формы FB, Интенсив: lead; неподписанные кампании по умолчанию отнесены к Вебинар (подтверждено 2026-08-13)",
-  "total_rows_seen": 1353,
+  "total_rows_seen": 1356,
   "raw": {
     "Вебинар": [
       {
@@ -8057,10 +8057,31 @@
       },
       {
         "date": "2026-12-21",
-        "spend": 10.79,
+        "spend": 10.8,
         "clicks": 45,
         "registrations": 11,
         "landing": 42
+      },
+      {
+        "date": "2026-12-22",
+        "spend": 14.4,
+        "clicks": 30,
+        "registrations": 6,
+        "landing": 0
+      },
+      {
+        "date": "2026-12-22",
+        "spend": 9.34,
+        "clicks": 54,
+        "registrations": 15,
+        "landing": 51
+      },
+      {
+        "date": "2026-12-22",
+        "spend": 17.58,
+        "clicks": 101,
+        "registrations": 8,
+        "landing": 81
       },
       {
         "date": "2026-10-20",
