@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T19:33:32Z",
+  "generated_at": "2026-12-25T19:33:35Z",
   "source": "Meta Marketing API (campaign-level daily insights), 2 рекламных кабинета",
   "note": "spend в USD (валюта кабинетов); clicks = клики по ссылке; registrations = Вебинар: CompleteRegistration + лид-формы FB, Интенсив: lead; неподписанные кампании по умолчанию отнесены к Вебинар (подтверждено 2026-08-13)",
-  "total_rows_seen": 1369,
+  "total_rows_seen": 1374,
   "raw": {
     "Вебинар": [
       {
@@ -8120,21 +8120,21 @@
       },
       {
         "date": "2026-12-23",
-        "spend": 9.3,
+        "spend": 9.31,
         "clicks": 36,
         "registrations": 1,
         "landing": 31
       },
       {
         "date": "2026-12-24",
-        "spend": 9.11,
+        "spend": 9.12,
         "clicks": 19,
         "registrations": 1,
         "landing": 0
       },
       {
         "date": "2026-12-24",
-        "spend": 45.16,
+        "spend": 45.17,
         "clicks": 111,
         "registrations": 16,
         "landing": 9
@@ -8148,7 +8148,7 @@
       },
       {
         "date": "2026-12-24",
-        "spend": 14.87,
+        "spend": 15.13,
         "clicks": 14,
         "registrations": 2,
         "landing": 12
@@ -8169,10 +8169,45 @@
       },
       {
         "date": "2026-12-24",
-        "spend": 40.05,
+        "spend": 40.14,
         "clicks": 153,
         "registrations": 4,
         "landing": 135
+      },
+      {
+        "date": "2026-12-25",
+        "spend": 9.41,
+        "clicks": 15,
+        "registrations": 3,
+        "landing": 0
+      },
+      {
+        "date": "2026-12-25",
+        "spend": 40.21,
+        "clicks": 87,
+        "registrations": 14,
+        "landing": 7
+      },
+      {
+        "date": "2026-12-25",
+        "spend": 30.07,
+        "clicks": 31,
+        "registrations": 6,
+        "landing": 25
+      },
+      {
+        "date": "2026-12-25",
+        "spend": 0.0,
+        "clicks": 0,
+        "registrations": 0,
+        "landing": 0
+      },
+      {
+        "date": "2026-12-25",
+        "spend": 32.86,
+        "clicks": 105,
+        "registrations": 5,
+        "landing": 86
       },
       {
         "date": "2026-10-20",
